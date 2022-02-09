@@ -78,6 +78,8 @@ bea/
     ...
 ```
 
+**Missing or incomplete**
+
 However, we need meta-information about the event that answers the following questions:
 
 * Which of the events above is the main or central event?

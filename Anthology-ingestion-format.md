@@ -10,7 +10,8 @@ Together, the year, venue ID, and volume name produce the Volume ID, e.g., `2020
 
 Each volume creates an implicit event.
 We can link together multiple volumes into a single event by listing them in a joint file.
-This 
+For example, the `ACL` event contains a list of all the volumes of all the workshops that were colocated with it.
+This information we can infer when importing many volumes together, though see the note below.
 
 ## Single volume
 
